@@ -5,7 +5,7 @@
 
 #### [Los archivos en /src/](https://github.com/Replase/CMBTN.jl/wiki/Los-archivos-en--src)
 
-#### [Los archivos en /test/](https://github.com/Replase/CMBTN.jl/wiki/Los-archivos-en--test-)
+#### [Los archivos en /test/](https://github.com/Replase/CMBTN.jl/wiki/Los-archivos-en--test)
 
 
 ## Los archivos/códigos se pueden encontrar en las siguientes ligas:
