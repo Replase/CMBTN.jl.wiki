@@ -1,4 +1,4 @@
-## En esta parte del wiki se describirán los archivos encontrados en [test](https://github.com/Replase/CMBTN.jl/tree/master/test).
+## En esta parte del wiki se describirán los archivos encontrados en [Replase/CMBTN/test](https://github.com/Replase/CMBTN.jl/tree/master/test).
 
 1. El primer archivo es: [datos](https://github.com/Replase/CMBTN.jl/blob/master/test/datos.txt).
 
