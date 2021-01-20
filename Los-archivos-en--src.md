@@ -11,7 +11,15 @@ end # module
 Va a devolver la información ya dividida por Estados, Población, etc. todos los datos que se pidieron
 
 2. El segundo archivo es: [Natalidad](https://github.com/Replase/CMBTN.jl/blob/master/src/Natalidad.jl)
-En este archivo encontraremos las funciones responsables de <...>
+En este archivo encontraremos las funciones responsables de <...> 
+Se llama la función, y se ingresa el año que se desea (1994-2019) 
+Se convierte a JSON, se pasa a un string, se parsea, regresa un diccionario
+Se regresa obj, 
+índice es el verificador
+
+La primera dirección es el total
+
+3. El tercer archivo es muy parecido al segundo 
 
 
 3. El tercer archivo es: [help](https://github.com/Replase/CMBTN.jl/blob/master/src/help.jl)
