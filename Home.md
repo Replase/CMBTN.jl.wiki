@@ -4,11 +4,11 @@ En cada página se describirán los procesos que se llevan a cabo para que este 
 
 ### Archivos encontrados en 
 * __*[src](https://github.com/Replase/CMBTN.jl/blob/master/src)*__
-  * __[CMBTN](https://github.com/Replase/CMBTN.jl/blob/master/src/CMBTN.jl)__
+  * __[CMBTN.jl](https://github.com/Replase/CMBTN.jl/blob/master/src/CMBTN.jl)__
 
-  * __[Natalidad](https://github.com/Replase/CMBTN.jl/blob/master/src/Natalidad.jl)__
+  * __[Natalidad.jl](https://github.com/Replase/CMBTN.jl/blob/master/src/Natalidad.jl)__
 
-  * __[help](https://github.com/Replase/CMBTN.jl/blob/master/src/help.jl)__
+  * __[help.jl](https://github.com/Replase/CMBTN.jl/blob/master/src/help.jl)__
 
 
 * __*[test](https://github.com/Replase/CMBTN.jl/tree/master/test)*__
@@ -17,6 +17,6 @@ En cada página se describirán los procesos que se llevan a cabo para que este 
 
   * __[runtests.jl](https://github.com/Replase/CMBTN.jl/blob/master/test/runtests.jl)__
 
-  * __[test](https://github.com/Replase/CMBTN.jl/tree/master/test)__
+
 
 
