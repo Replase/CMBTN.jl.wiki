@@ -10,19 +10,19 @@
 
 ## Los archivos/códigos se pueden encontrar en las siguientes ligas:
  
-* __[src](https://github.com/Replase/CMBTN.jl/blob/master/src)__
-  * __*[CMBTN.jl](https://github.com/Replase/CMBTN.jl/blob/master/src/CMBTN.jl)*__
+* __[Replase/CMBTN.jl/tree/master/src](https://github.com/Replase/CMBTN.jl/blob/master/src)__
+  * __[Replase/CMBTN.jl/blob/master/src/CMBTN.jl](https://github.com/Replase/CMBTN.jl/blob/master/src/CMBTN.jl)__
 
-  * __*[Natalidad.jl](https://github.com/Replase/CMBTN.jl/blob/master/src/Natalidad.jl)*__
+  * __[Replase/CMBTN.jl/blob/master/src/Natalidad.jl](https://github.com/Replase/CMBTN.jl/blob/master/src/Natalidad.jl)__
 
-  * __*[help.jl](https://github.com/Replase/CMBTN.jl/blob/master/src/help.jl)*__
+  * __[Replase/CMBTN.jl/blob/master/src/help.jl](https://github.com/Replase/CMBTN.jl/blob/master/src/help.jl)__
 
 
-* __[test](https://github.com/Replase/CMBTN.jl/tree/master/test)__
+* __[Replase/CMBTN.jl/tree/master/test](https://github.com/Replase/CMBTN.jl/tree/master/test)__
 
-  * __*[datos.txt](https://github.com/Replase/CMBTN.jl/blob/master/test/datos.txt)*__
+  * __[Replase/CMBTN.jl/blob/master/test/datos.txt](https://github.com/Replase/CMBTN.jl/blob/master/test/datos.txt)__
 
-  * __*[runtests.jl](https://github.com/Replase/CMBTN.jl/blob/master/test/runtests.jl)*__
+  * __[Replase/CMBTN.jl/blob/master/test/runtests.jl](https://github.com/Replase/CMBTN.jl/blob/master/test/runtests.jl)__
 
 
 
