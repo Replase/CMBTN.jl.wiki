@@ -197,7 +197,19 @@ function downA(API::String)::Dict
 end
 ```
 
+### 6. El sexto archivo es: [info](https://github.com/Replase/CMBTN.jl/blob/master/src/info.jl)
+Contiene la información referente a los APIs con los cuáles se trabajarán.
+``` julia 
+apis=Vector()
+push!(apis,"https://www.inegi.org.mx/app/api/indicadores/desarrolladores/jsonxml/INDICATOR/1002000001,1002000010,3105001001,6207020032,6207020033,1002000013,1002000026,1002000030,6207019034/es/07000001/true/BISE/2.0/5ca25658-cc51-c4fd-62cd-75148bd43e3a?type=json")
+<...>
+push!(apis,"https://www.inegi.org.mx/app/api/indicadores/desarrolladores/jsonxml/INDICATOR/1002000001,1002000010,3105001001,6207020032,6207020033,1002000013,1002000026,1002000030,6207019034/es/07000032/true/BISE/2.0/5ca25658-cc51-c4fd-62cd-75148bd43e3a?type=json")
 
+Estados=Vector()
+push!(Estados,"AGUACALIENTES")
+<...>
+push!(Estados,"ZACATECAS")
+```
 
 
 
