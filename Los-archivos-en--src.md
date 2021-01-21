@@ -122,27 +122,82 @@ function Cantidad_total_de(categoria::String,anio::String)::Int
 end
 ```
 
-
-
-
-decompress
-Descomprime el archivo, está sobrecargada, devuelve el archivo, le mandas la dirección a donde quieres que se vaya. La función lo descomprime y lo guarda en donde estás trabajando (en docs lo guarda en docs). 
-
+### 5. El quinto archivo es: [help](https://github.com/Replase/CMBTN.jl/blob/master/src/help.jl)
+Esta función, entre otras cosas, se encarga de descomprimir un archivo `.zip` para después guardarlo en la dirección actual donde se esté trabajando (se puede utilizar *pwd()* para ver la dirección actual).
+``` julia
+function decompress(zipp::String,dir::String)  #Descomprime un .zip dando su direccion y donde cae
+    InfoZIP.unzip(zipp,dir)
+end
+function decompress(zipp::String) #descomprime un .zip y lo guarda el la direccion actual
+    InfoZIP.unzip(zipp,pwd())
+end
+```
 DFCSV
-Para pasar de un CSV a un DataFrames, si es true es CSV con punto y coma,  si es false entonces es CSV con comas
+Para pasar de un CSV a un DataFrames, si es true es CSV con punto y coma,  si es false entonces es CSV con comas.
+``` julia
+function DFCSV(csvv::String,g::Bool)::DataFrame
+    if g
+        f=DataFrame(load(csvv,delim=';'))  #Lee un archivo csv si manda true esta divido por ; si no es ,
+    else
+        f=DataFrame(load(csvv))
+    end
+    return f
+end
+```
 
 filecsv 
-envía un Dataframe y guarda en un CSV en donde estás trabajando
+Envía un Dataframe y guarda en un CSV en donde estás trabajando
+``` julia
+function filecsv(file::DataFrame)
+    a=save("file.csv",file)                  #crea un arhchivo csv en el directorio base
+end
+```
 
 downl
-Envías un string de un URL de un archivo y su dirección donde quieres que se guarde, va a devolver el string donde está guardado
-Si no le mandas dirección se guarda donde estás trabajando
-
-a=HTTP 
-Descarga un archivo y lo guarda en la dirección que lo mandaste
+Envía un string de un URL de un archivo y su dirección donde quieres que se guarde, va a devolver el string donde está guardado.
+Si no le mandas dirección se guarda donde estás trabajando.
+`a=HTTP` 
+Descarga un archivo y lo guarda en la dirección que lo mandaste.
+``` julia
+function downl(url::String,dir::String)::String
+        a=HTTP.download(url,dir)                            #Descarga un archivo y si es un zip lo descomprime
+        #b=sizeof(a)
+        #c=b-2
+        #tipo=a[c]*a[c+1]*a[c+2]
+        tipo=a[end-2:end]
+        if tipo == "zip"
+            decompress(a,dir)
+            return ""
+        end
+        return a
+end
+function downl(url::String)::String
+    a=HTTP.download(url,pwd())
+    #b=sizeof(a)
+    #c=b-2
+    #tipo=a[c]*a[c+1]*a[c+2]
+    tipo=a[end-2:end]
+    if tipo == "zip"
+        decompress(a,pwd())
+        return pwd()
+    end
+    return a
+end
+```
 
 downA 
 Envías API y devuelve un diccionario, pasa la API a un string 
+``` julia
+function downA(API::String)::Dict
+    a=HTTP.request("GET",API)
+    f=String(a.body)
+    Dic=Dict()
+    Dic=JSON.parse(f)
+    return Dic
+end
+```
+
+
 
 
 
