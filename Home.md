@@ -1,4 +1,9 @@
-__ANTES DE USAR EL PKG SE DEBERÁ TECLEAR ´´´
+__ANTES DE USAR EL PKG SE DEBERÁ TECLEAR__ 
+´´´ julia 
+pkg> add https://github.com/Replase/CMBTN.jl 
+pkg> add ZipFile
+using CMBTN ´´´
+
 
 *Este es el wiki para CMBTN.jl.*
 
