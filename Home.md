@@ -1,6 +1,10 @@
+__ANTES DE USAR EL PKG SE DEBERÁ TECLEAR ´´´
+
 *Este es el wiki para CMBTN.jl.*
 
 *En cada página se describirán los procesos que se llevan a cabo para que este Pkg funcione según las especificaciones del proyecto.*
+
+```Para instalar el Pkg se deberá escribir:```
 ## Tabla de Contenido:
 
 #### [Los archivos en /src/](https://github.com/Replase/CMBTN.jl/wiki/Los-archivos-en--src)
