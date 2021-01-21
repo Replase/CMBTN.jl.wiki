@@ -1,14 +1,16 @@
-``` Para instalar el Pkg se deberá escribir: ``` 
+*Este es el wiki para CMBTN.jl.*
+
+*En cada página se describirán los procesos que se llevan a cabo para que este Pkg funcione según las especificaciones del proyecto.*
+
+
+## ``` Para instalar el Pkg se deberá escribir: ``` 
+
 ``` julia 
 pkg> add https://github.com/Replase/CMBTN.jl 
 pkg> add ZipFile
 using CMBTN 
 ``` 
 
-
-*Este es el wiki para CMBTN.jl.*
-
-*En cada página se describirán los procesos que se llevan a cabo para que este Pkg funcione según las especificaciones del proyecto.*
 
 
 ## Tabla de Contenido:
@@ -20,12 +22,21 @@ using CMBTN
 
 ## Los archivos/códigos se pueden encontrar en las siguientes ligas:
  
-* __[Replase/CMBTN.jl/tree/master/src](https://github.com/Replase/CMBTN.jl/blob/master/src)__
+* __[Replase/CMBTN.jl/tree/master/src](https://github.com/Replase/CMBTN.jl/tree/master/src)__
   * __[Replase/CMBTN.jl/blob/master/src/CMBTN.jl](https://github.com/Replase/CMBTN.jl/blob/master/src/CMBTN.jl)__
 
-  * __[Replase/CMBTN.jl/blob/master/src/Natalidad.jl](https://github.com/Replase/CMBTN.jl/blob/master/src/Natalidad.jl)__
+  * __[Replase/CMBTN.jl/blob/master/src/apis.jl](https://github.com/Replase/CMBTN.jl/blob/master/src/apis.jl)__
+
+  * __[Replase/CMBTN.jl/blob/master/src/data.jl](https://github.com/Replase/CMBTN.jl/blob/master/src/data.jl)__
+
+  * __[Replase/CMBTN.jl/blob/master/src/extracDatosNatyMor.jl](https://github.com/Replase/CMBTN.jl/blob/master/src/extracDatosNatyMor.jl)__
 
   * __[Replase/CMBTN.jl/blob/master/src/help.jl](https://github.com/Replase/CMBTN.jl/blob/master/src/help.jl)__
+
+  * __[Replase/CMBTN.jl/blob/master/src/info.jl](https://github.com/Replase/CMBTN.jl/blob/master/src/info.jl)__
+
+
+
 
 
 * __[Replase/CMBTN.jl/tree/master/test](https://github.com/Replase/CMBTN.jl/tree/master/test)__
