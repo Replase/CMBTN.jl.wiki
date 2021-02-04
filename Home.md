@@ -13,7 +13,8 @@ julia> using CMBTN
 
 
 
-## __LA DOCUMENTACIÓN DE LOS ARCHIVOS/CÓDIGOS SE ENCUENTRA EN LAS SIGUIENTES LIGAS:__
+## __La documentación de los archivos/códigos se encuentran en las siguientes ligas:__
+
 
 ### [Los archivos en /src/](https://github.com/Replase/CMBTN.jl/wiki/Los-archivos-en--src)
 
