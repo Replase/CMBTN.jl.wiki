@@ -56,6 +56,7 @@ function Estado_data()
     filecsv(data,"Estados")
 end
 ```
+
 Lo siguiente necesita el `PATH` del Pkg para poder usarse.
 Una manera de conseguir este `PATH` es con lo siguiente: 
 ``` 
@@ -135,7 +136,8 @@ HTTP.get("https://www.inegi.org.mx/app/api/indicadores/desarrolladores/jsonxml/I
 ```
 
 ### 3. El tercer archivo es: [data](https://github.com/Replase/CMBTN.jl/blob/master/src/data.jl)
-Esta función sirve para convertir un vector a un diccionario con el cual después se puede trabajar en el código.
+Esta función sirve para retornar un vector con los datos pedidos.
+
 ``` julia
 function inegi(dic::Dict)::Vector
       a=get(dic,"Series",3)
@@ -148,7 +150,9 @@ function inegi(dic::Dict)::Vector
             push!(vector,dic2)
       end
 ```
+
 Esta función parsea un URL y regresa `f` la cual es un identificador para el estado con el cual se quiera trabajar.
+
 ``` julia
 function estadoid(url::String)::Int64
       a=url[182:189]
@@ -157,7 +161,24 @@ function estadoid(url::String)::Int64
       return f
 end
 ```
+
+Obtiene un ID de un estado y su municipio según el API que se mande. Se inserta un vector y luego retorna ese vector.
+
+``` julia
+function municid(url::String)::Vector
+      a=url[187:189]
+      g=parse(Int64,a)
+      f=url[190:193]
+      f=parse(Int64,f)
+      vec=Vector()
+      push!(vec,g)
+      push!(vec,f)
+      return vec
+end
+```
+
 Esta función verifica si se desea trabajar con un indicador o con un valor.
+
 ``` julia
 function dataind(vect::Vector,g::Bool)::Vector
       vec=Vector(undef,1)
@@ -174,8 +195,6 @@ function dataind(vect::Vector,g::Bool)::Vector
       return vec
 end
 ```
-
-La primera dirección es el total
 
 
 ### 4. El cuarto archivo es: [extracDatosNatyMor](https://github.com/Replase/CMBTN.jl/blob/master/src/extracDatosNatyMor.jl)
