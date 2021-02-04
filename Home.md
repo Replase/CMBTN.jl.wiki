@@ -45,15 +45,15 @@ julia> using CMBTN
 
   * __[Replase/CMBTN.jl/blob/master/src/info.jl](https://github.com/Replase/CMBTN.jl/blob/master/src/info.jl)__
 
-  *__[Replase/CMBTN.jl/blob/master/src/migración.jl](https://github.com/Replase/CMBTN.jl/blob/master/src/migraci%C3%B3n.jl)__
+  * __[Replase/CMBTN.jl/blob/master/src/migración.jl](https://github.com/Replase/CMBTN.jl/blob/master/src/migraci%C3%B3n.jl)__
 
-  *__[Replase/CMBTN.jl/blob/master/src/municipio.txt](https://github.com/Replase/CMBTN.jl/blob/master/src/municipio.txt)__
+  * __[Replase/CMBTN.jl/blob/master/src/municipio.txt](https://github.com/Replase/CMBTN.jl/blob/master/src/municipio.txt)__
 
-  *__[Replase/CMBTN.jl/blob/master/src/pobreza y extrema.jl](https://github.com/Replase/CMBTN.jl/blob/master/src/pobreza%20y%20extrema.jl)__
+  * __[Replase/CMBTN.jl/blob/master/src/pobreza y extrema.jl](https://github.com/Replase/CMBTN.jl/blob/master/src/pobreza%20y%20extrema.jl)__
 
-  *__[Replase/CMBTN.jl/blob/master/src/porcentaje de pobreza extrema.csv](https://github.com/Replase/CMBTN.jl/blob/master/src/porcentaje%20de%20pobreza%20extrema.csv)__
+  * __[Replase/CMBTN.jl/blob/master/src/porcentaje de pobreza extrema.csv](https://github.com/Replase/CMBTN.jl/blob/master/src/porcentaje%20de%20pobreza%20extrema.csv)__
 
-  *__[Replase/CMBTN.jl/blob/master/src/porcentaje de pobreza.csv](https://github.com/Replase/CMBTN.jl/blob/master/src/porcentaje%20de%20pobreza.csv)__
+  * __[Replase/CMBTN.jl/blob/master/src/porcentaje de pobreza.csv](https://github.com/Replase/CMBTN.jl/blob/master/src/porcentaje%20de%20pobreza.csv)__
 
 
 
