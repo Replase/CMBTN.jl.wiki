@@ -13,11 +13,11 @@ julia> using CMBTN
 
 
 
-## Tabla de Contenido:
+# Tabla de Contenido:
 
-#### [Los archivos en /src/](https://github.com/Replase/CMBTN.jl/wiki/Los-archivos-en--src)
+## [Los archivos en /src/](https://github.com/Replase/CMBTN.jl/wiki/Los-archivos-en--src)
 
-#### [Los archivos en /test/](https://github.com/Replase/CMBTN.jl/wiki/Los-archivos-en--test)
+## [Los archivos en /test/](https://github.com/Replase/CMBTN.jl/wiki/Los-archivos-en--test)
 
 
 
