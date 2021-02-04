@@ -336,12 +336,13 @@ a = df_migracion()
 ```
 ### 8. El octavo archivo es: [indimigra.csv](https://github.com/Replase/CMBTN.jl/blob/master/src/indimigra.csv)
 Es la tabla con los datos referentes al índice migratorio.
-| Entidad         | IDH 2010      | IDH 2000   |
-| --------------- |:-------------:| :---------:|
-| Aguascalientes  | 0.7521        | 0.82       |
-| ...             | ...           |   ...      |
-| Zacatecas       | 0.7057        | 0.75       |
-| Nacional        | 0.739         | 0.79       |
+| Entidad         |% Residen_en_la_entidad| %Residen_en_otra_enti|%Residentes_en_otro_pais |
+| --------------- |:---------------------:| :-------------------:|:----------------------: |
+| Tabasco         | 97.4                  | 2.5                  |0.1                      |
+| ...             | ...                   |   ...                | ...                     |
+| Zacatecas       | 97.1                  | 2                    | 1                       |
+| Baja California | 92.8                  | 6                    | 1.2                     |
+
 
 ### 9. El noveno archivo es: [info.jl](https://github.com/Replase/CMBTN.jl/blob/master/src/info.jl)
 Contiene la información referente a los APIs con los cuáles se trabajarán.
