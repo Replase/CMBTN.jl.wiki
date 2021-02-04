@@ -13,37 +13,11 @@ julia> using CMBTN
 
 
 
-# Tabla de Contenido:
+## __LA DOCUMENTACIÓN DE LOS ARCHIVOS/CÓDIGOS SE ENCUENTRA EN LAS SIGUIENTES LIGAS:__
 
-## [Los archivos en /src/](https://github.com/Replase/CMBTN.jl/wiki/Los-archivos-en--src)
+### [Los archivos en /src/](https://github.com/Replase/CMBTN.jl/wiki/Los-archivos-en--src)
 
-## [Los archivos en /test/](https://github.com/Replase/CMBTN.jl/wiki/Los-archivos-en--test)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+### [Los archivos en /test/](https://github.com/Replase/CMBTN.jl/wiki/Los-archivos-en--test)
 
 
 
