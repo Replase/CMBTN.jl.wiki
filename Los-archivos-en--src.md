@@ -30,6 +30,7 @@ También va a devolver la información ya dividida según el valor que se desee 
 ```
 
 Este código hace una gran parte del trabajo que se realiza en el Pkg entero. 
+
 Lo siguiente pone los datos en un DataFrame, luego crea un archivo con el nombre "estados" junto con la fecha y hora en que se creó este archivo.
 
 ``` julia
