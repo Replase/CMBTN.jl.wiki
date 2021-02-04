@@ -20,7 +20,7 @@ julia> using CMBTN
 ## [Los archivos en /test/](https://github.com/Replase/CMBTN.jl/wiki/Los-archivos-en--test)
 
 
-
+<...>
 
 
 
