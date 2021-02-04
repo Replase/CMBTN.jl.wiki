@@ -309,6 +309,7 @@ function downA(API::String)::Dict
 end
 ```
 ### 6. El sexto archivo es: [idh.csv](https://github.com/Replase/CMBTN.jl/blob/master/src/idh.csv)
+Contiene una tabla con los valores referentes al Índice de Desarrollo Humano.
 | Entidad         | IDH 2010      | IDH 2000  |
 | --------------- |:-------------:| ---------:|
 | Aguascalientes  | 0.7521        | 0.82      |
