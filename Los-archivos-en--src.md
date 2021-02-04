@@ -210,6 +210,37 @@ push!(Estados,"AGUACALIENTES")
 <...>
 push!(Estados,"ZACATECAS")
 ```
+data.jl
+# filescsv 
+Se crea un archivo llamado file con la fecha, en el segundo le pones el nombre que quieras
+# downl 
+Se puede aclarar qué dirección quieres para 
+# downA
+mandas un string con api, esa string llama a la api, pide la informacion y la pasa a un vector
+marca error en caso de que esté bloqueado, y dice que lo hagas
+retorna un vector con los datos de la api
+# inegi 
+ahora retorna un vector
+# estadoid
+obtiene id de un estado segun un api que mandas
+# municid
+obtiene id de un estado y su municipio segun un api que mandas, inserta en un vector y retorna ese vector
+# dataind
+no tiene funcion clara
+
+CMBTN.jl
+# estado_data
+pone los datos en un dataframe, crea un archivo con el nombre "estados" y la hora y fecha
+# municipio_estado
+envia el path del pkg, se tiene que especificar el path del pkg segun los datos del usuario 
+disco duro->users->nombre->.julia->packages->CMBTN->la carpeta mas actual
+es la direccion que necesitamos, funciona solo con doble \\
+!puede llegar a tardar hasta 40 minutos, ya que la inegi bloquea las consultas, crea un archivo llamado municipios mas la fecha
+# union covid
+enviar la ubicacion de donde esta el archivo de municipios o estados creado por estado_data y municipio_estado
+descarga los archivos del covid, los carga y los une con los datos del archivo, luego crea un archivo llamado COVID19ESTADOS O COVID19MUNICIPIOS
+
+
 
 
 
