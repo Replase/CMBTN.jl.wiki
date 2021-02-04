@@ -8,6 +8,10 @@ include("help.jl")
 include("data.jl")
 include("info.jl")
 include("extracDatosNatyMor.jl")
+include("migración.jl")
+include("pobreza y extrema.jl")
+include("idh.jl")
+
 ```
 
 También va a devolver la información ya dividida según el valor que se desee obtener:
@@ -25,6 +29,95 @@ También va a devolver la información ya dividida según el valor que se desee 
     indi=value[193:224]
 ```
 
+Este código hace una gran parte del trabajo que se realiza en el Pkg entero. 
+Lo siguiente pone los datos en un DataFrame, luego crea un archivo con el nombre "estados" junto con la fecha y hora en que se creó este archivo.
+
+``` julia
+function Estado_data()
+    V=apis
+    ids=Vector()
+    info=Vector()
+    for x in V
+        k=estadoid(x)
+        v=downA(x)
+        awa=inegi(v)
+        push!(info,awa)
+        push!(ids,k)
+    end
+    nine=Vector(undef,9)
+    for n in 1:9
+        data=Vector(undef,1)
+        for x in info
+            push!(data,x[n])
+        end
+        nine[n]=deleteat!(data,1)
+    end
+    data=DataFrame(id=ids,Estado=Estados,Poblacion_total=nine[1],Media_edad=nine[2],Fecundidad=nine[3],Nacimientos=nine[4],Defunciones=nine[5],Densidad_pob=nine[6],Hombres=nine[8],Mujeres=nine[9],indigena=nine[7])
+    filecsv(data,"Estados")
+end
+```
+Lo siguiente necesita el `PATH` del Pkg para poder usarse.
+Una manera de conseguir este `PATH` es con lo siguiente: 
+``` 
+"C:\\Users\\ASUS\\.julia\\packages\\CMBTN"
+```
+Esta es la parte del código que tarda más tiempo. Esto se debe a que la INEGI bloquea las consultas tan continuas, por lo que el mismo código fue escrito para evitar esto, y en lugar de detener por completo el proceso, toma más tiempo.
+
+``` julia
+function Municipio_Estado(path::String)                                        
+#Tiene que insertar el path del package CMBTN
+    m="\\src\\municipio.txt"
+    p=path*m
+    f=open(p)
+    s=readlines(f)
+    close(f)
+    ide=Vector()
+    idm=Vector()
+    info=Vector()
+    for (i,x) in enumerate(s)
+        ids=municid(x)
+        Dic=downA(x)
+        awa=inegi(Dic)
+        push!(info,awa)
+        push!(ide,ids[1])
+        push!(idm,ids[2])
+        if i==500
+            sleep(120)
+            println("Seguimos haciendo las consultas...\n")
+        end
+        if i==1000
+            sleep(120)
+            println("Seguimos haciendo las consultas...\n")
+        end
+        if i==1500
+            sleep(120)
+            println("Seguimos haciendo las consultas...\n")
+        end
+        if i==2000
+            sleep(120)
+            println("Seguimos haciendo las consultas...\n")
+        end
+    end
+    nine=Vector(undef,9)
+    for n in 1:9
+        data=Vector(undef,1)
+        for x in info
+            try
+                push!(data,x[n])
+            catch err
+                push!(data,999)
+            end
+        end
+        nine[n]=deleteat!(data,1)
+    end
+    data=DataFrame(id_Estado=ide,id_municipio=idm,Poblacion_total=nine[1],Media_edad=nine[2],Fecundidad=nine[3],Nacimientos=nine[4],Defunciones=nine[5],Densidad_pob=nine[6],Hombres=nine[8],Mujeres=nine[9],indigena=nine[7])
+    filecsv(data,"MUNICIPIOS")
+    println("Listo")
+end
+```
+
+La última función de este código envía la ubicación del archivo de municipios o estados creados por `estado_data`y `municipio_estado`. 
+Descarga los archivos referentes al covid, los carga y los une con los datos del archivo, luego crea un archivo llamado `COVID19ESTADOS` o `COVID19MUNICIPIOS`.  
 
 ### 2. El segundo archivo es: [apis](https://github.com/Replase/CMBTN.jl/blob/master/src/apis.jl)
 En este archivo encontraremos las APIs a través de las cuales se extrae la información directamente del INEGI.
