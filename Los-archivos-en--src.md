@@ -120,7 +120,7 @@ end
 La última función de este código envía la ubicación del archivo de municipios o estados creados por `estado_data`y `municipio_estado`. 
 Descarga los archivos referentes al covid, los carga y los une con los datos del archivo, luego crea un archivo llamado `COVID19ESTADOS` o `COVID19MUNICIPIOS`.  
 
-### 2. El segundo archivo es: [apis](https://github.com/Replase/CMBTN.jl/blob/master/src/apis.jl)
+### 2. El segundo archivo es: [apis.jl](https://github.com/Replase/CMBTN.jl/blob/master/src/apis.jl)
 En este archivo encontraremos las APIs a través de las cuales se extrae la información directamente del INEGI.
 
 ``` julia
@@ -135,7 +135,7 @@ Muertes =
 HTTP.get("https://www.inegi.org.mx/app/api/indicadores/desarrolladores/jsonxml/INDICATOR/1002000030,1002000031,1002000032/es/07000032/false/BISE/2.0/5568de47-3c5d-eb22-1c3c-9d4294ee5b77?type=json"),]
 ```
 
-### 3. El tercer archivo es: [data](https://github.com/Replase/CMBTN.jl/blob/master/src/data.jl)
+### 3. El tercer archivo es: [data.jl](https://github.com/Replase/CMBTN.jl/blob/master/src/data.jl)
 Esta función sirve para retornar un vector con los datos pedidos.
 
 ``` julia
@@ -197,7 +197,7 @@ end
 ```
 
 
-### 4. El cuarto archivo es: [extracDatosNatyMor](https://github.com/Replase/CMBTN.jl/blob/master/src/extracDatosNatyMor.jl)
+### 4. El cuarto archivo es: [extracDatosNatyMor.jl](https://github.com/Replase/CMBTN.jl/blob/master/src/extracDatosNatyMor.jl)
 Esta función se encarga de acceder a la información de natalidad o mortalidad según se pida, para después ingresar el año con el que se desea trabajar (en un rango de 1994-2019).
 Luego se convierte a JSON, se pasa a un string, el cual se parsea y regresa un diccionario.
 
@@ -234,7 +234,7 @@ function Cantidad_total_de(categoria::String,anio::String)::Int
 end
 ```
 
-### 5. El quinto archivo es: [help](https://github.com/Replase/CMBTN.jl/blob/master/src/help.jl)
+### 5. El quinto archivo es: [help.jl](https://github.com/Replase/CMBTN.jl/blob/master/src/help.jl)
 Esta función, entre otras cosas, se encarga de descomprimir un archivo `.zip` para después guardarlo en la dirección actual donde se esté trabajando (se puede utilizar *pwd()* para ver la dirección actual).
 ``` julia
 function decompress(zipp::String,dir::String)  #Descomprime un .zip dando su direccion y donde cae
@@ -308,15 +308,42 @@ function downA(API::String)::Dict
     return Dic
 end
 ```
-### 6. El sexto archivo es: [idh,csv](https://github.com/Replase/CMBTN.jl/blob/master/src/idh.csv)
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+### 6. El sexto archivo es: [idh.csv](https://github.com/Replase/CMBTN.jl/blob/master/src/idh.csv)
+| Entidad         | IDH 2010      | IDH 2000  |
+| --------------- |:-------------:| ---------:|
+| Aguascalientes  | 0.7521        | 0.82      |
+| ...             | ...           |   ...     |
+| Zacatecas       | 0.7057        | 0.75      |
+| Nacional        | 0.739         | 0.79      |
 
+### 7. El séptimo archivo es [idh.jl](https://github.com/Replase/CMBTN.jl/blob/master/src/idh.jl)
+Es un archivo corto que usa un String de parámetro y retorna un DataFrame.
+Incluye el archivo `\\src\\idh.csv` para utilizarse después en el código como un DataFrame. 
 
-### 7. El séptimo archivo es: [info](https://github.com/Replase/CMBTN.jl/blob/master/src/info.jl)
+``` julia
+using CSVFiles, DataFrames
+
+function df_IDH(path::String)::DataFrame
+    archi = "\\src\\idh.csv"
+    archi = path * archi
+    df = DataFrame(load(archi))
+    return df
+end
+```
+#### Un ejemplo:
+``` julia
+a = df_migracion()
+```
+### 8. El octavo archivo es: [indimigra.csv](https://github.com/Replase/CMBTN.jl/blob/master/src/indimigra.csv)
+Es la tabla con los datos referentes al índice migratorio.
+| Entidad         | IDH 2010      | IDH 2000   |
+| --------------- |:-------------:| :---------:|
+| Aguascalientes  | 0.7521        | 0.82       |
+| ...             | ...           |   ...      |
+| Zacatecas       | 0.7057        | 0.75       |
+| Nacional        | 0.739         | 0.79       |
+
+### 9. El noveno archivo es: [info.jl](https://github.com/Replase/CMBTN.jl/blob/master/src/info.jl)
 Contiene la información referente a los APIs con los cuáles se trabajarán.
 ``` julia 
 apis=Vector()
