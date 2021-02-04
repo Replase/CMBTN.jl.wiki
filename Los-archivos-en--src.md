@@ -359,6 +359,75 @@ push!(Estados,"AGUACALIENTES")
 push!(Estados,"ZACATECAS")
 ```
 
+### 10. El décimo archivo es: [migración.jl](https://github.com/Replase/CMBTN.jl/blob/master/src/migraci%C3%B3n.jl)
+Este archivo utiliza un `String` como parámetro y retorna un DataFrame que incluye información sobre el índice de migración.
+
+``` julia
+using CSVFiles, DataFrames
+#a = df_migracion()
+
+function df_migracion(path::String)::DataFrame
+    archi = "\\src\\indimigra.csv"
+    archi = path * archi
+    df = DataFrame(load(archi))
+    return df
+end
+```
+
+### 11. El onceavo archivo es: [municipio.txt](https://github.com/Replase/CMBTN.jl/blob/master/src/municipio.txt)
+Este archivo incluye las APIs necesarias para acceder a los datos sobre los municipios.
+``` text
+https://www.inegi.org.mx/app/api/indicadores/desarrolladores/jsonxml/INDICATOR/1002000001,1002000010,3105001001,6207020032,6207020033,1002000013,1002000026,1002000030,6207019034/es/070000010001/true/BISE/2.0/5ca25658-cc51-c4fd-62cd-75148bd43e3a?type=json
+<...>
+https://www.inegi.org.mx/app/api/indicadores/desarrolladores/jsonxml/INDICATOR/1002000001,1002000010,3105001001,6207020032,6207020033,1002000013,1002000026,1002000030,6207019034/es/070000320058/true/BISE/2.0/5ca25658-cc51-c4fd-62cd-75148bd43e3a?type=json
+```
+
+### 12. El doceavo archivo es: [pobreza y extrema.jl](https://github.com/Replase/CMBTN.jl/blob/master/src/pobreza%20y%20extrema.jl)
+Este archivo utiliza dos funciones: `df_pobreza` y `df_pobreza_extrema` ambas usan `String` como parámetros y retornan un DataFrame con los datos de pobreza y pobreza extrema, respectivamente.
+
+``` julia 
+using CSVFiles, DataFrames
+
+function df_pobreza(path::String)::DataFrame
+    archi = "\\src\\porcentaje de pobreza.csv"
+    archi = path * archi
+    df = DataFrame(load(archi))
+    return df
+end
+
+function df_pobreza_extrema(path::String)::DataFrame
+    archi = "\\src\\porcentaje de pobreza extrema.csv"
+    archi = path * archi
+    df = DataFrame(load(archi))
+    return df
+end
+```
+
+Un ejemplo de cómo usar la función: 
+``` julia 
+p = df_pobreza()
+ex = df_pobreza_extrema()
+```
+
+### 13. El treceavo archivo es: [porcentaje de pobreza extrema.csv](https://github.com/Replase/CMBTN.jl/blob/master/src/porcentaje%20de%20pobreza%20extrema.csv)
+Este archivo contiene la información referente al porcentaje de pobreza extrema en formato `.csv`
+  
+| Entidad                  |2008|2010|2012|2014|2016|2018|
+| ------------------------ |:--:|:--:|:--:|:--:|:--:|:--:|
+| Aguascalientes           |4.2 |3.8 |3.4 |2.1 |2.3 | 1.2|
+| ...                      |... |... |... |... |... | ...|
+| Zacatecas                |9.5 |10.8|7.5 |5.7 |3.5 | 3.4|
+| Estados Unidos Mexicanos |11.0|11.3|9.8 |9.5 |7.6 | 7.4|
+
+### 14. El catorceavo archivo es: [porcenataje de pobreza.csv](https://github.com/Replase/CMBTN.jl/blob/master/src/porcentaje%20de%20pobreza.csv)
+Este archivo contiene la información referente al porcentaje de pobreza en formato `.csv`
+| Entidad                  |2008|2010|2012|2014|2016|2018|
+| ------------------------ |:---:|:---:|:---:|:---:|:---:|:---:|
+| Aguascalientes           |37.6 |38.1 |37.8 |34.8 |28.2 | 26.2|
+| ...                      |...  |...  |...  |...  |...  | ... |
+| Zacatecas                |50.1 |60.2 |54.2 |52.3 |49.0 | 46.8|
+| Estados Unidos Mexicanos |44.4 |46.1 |45.5 |46.2 |43.6 | 41.9|
+
 
 
 
