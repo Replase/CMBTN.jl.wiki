@@ -235,6 +235,20 @@ function Cantidad_total_de(categoria::String,anio::String)::Int
 end
 ```
 
+Un ejemplo:
+``` julia
+#Ejemplos de uso
+a = Cantidad_total_de("natalidad", "1996")
+b = Cantidad_total_de("mortalidad", "2019")
+c = Cantidad_total_de("natalidad", "campeche", "2019", "total")
+d = Cantidad_total_de("natalidad", "campeche", "2001", "hombre")
+e = Cantidad_total_de("mortalidad", "veracruz", "2019", "mujer")
+f = vector_x_anio_de_nacimientos()
+g = vector_x_anio_de_muertes()
+df = df_nacimientos_x_anio()
+dfm = df_muertes_x_anio()
+```
+
 ### 5. El quinto archivo es: [help.jl](https://github.com/Replase/CMBTN.jl/blob/master/src/help.jl)
 Esta función, entre otras cosas, se encarga de descomprimir un archivo `.zip` para después guardarlo en la dirección actual donde se esté trabajando (se puede utilizar *pwd()* para ver la dirección actual).
 ``` julia
@@ -245,7 +259,7 @@ function decompress(zipp::String) #descomprime un .zip y lo guarda el la direcci
     InfoZIP.unzip(zipp,pwd())
 end
 ```
-DFCSV
+`DFCSV`
 Para pasar de un CSV a un DataFrames, si es true es CSV con punto y coma,  si es false entonces es CSV con comas.
 ``` julia
 function DFCSV(csvv::String,g::Bool)::DataFrame
@@ -258,7 +272,7 @@ function DFCSV(csvv::String,g::Bool)::DataFrame
 end
 ```
 
-filecsv 
+`filecsv` 
 Envía un Dataframe y guarda en un CSV en donde estás trabajando
 ``` julia
 function filecsv(file::DataFrame)
@@ -266,7 +280,7 @@ function filecsv(file::DataFrame)
 end
 ```
 
-downl
+`downl`
 Envía un string de un URL de un archivo y su dirección donde quieres que se guarde, va a devolver el string donde está guardado.
 Si no le mandas dirección se guarda donde estás trabajando.
 `a=HTTP` 
@@ -298,7 +312,7 @@ function downl(url::String)::String
 end
 ```
 
-downA 
+`downA`
 Envías API y devuelve un diccionario, pasa la API a un string 
 ``` julia
 function downA(API::String)::Dict
@@ -309,6 +323,18 @@ function downA(API::String)::Dict
     return Dic
 end
 ```
+
+Unos ejemplos de su uso:
+
+``` julia
+InfoZIP.unzip("Test.zip","D:\\IngenieriaDeSoftware\\Atom-Julia")
+
+f = DataFrame(load("Test.csv",delim=';'))
+
+first = save("Test.csv",file)    
+
+```
+
 ### 6. El sexto archivo es: [idh.csv](https://github.com/Replase/CMBTN.jl/blob/master/src/idh.csv)
 Contiene una tabla con los valores referentes al Índice de Desarrollo Humano.
 | Entidad         | IDH 2010      | IDH 2000  |
