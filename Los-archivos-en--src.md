@@ -62,7 +62,7 @@ Una manera de conseguir este `PATH` es con lo siguiente:
 ``` 
 "C:\\Users\\ASUS\\.julia\\packages\\CMBTN"
 ```
-Esta es la parte del código que tarda más tiempo. Esto se debe a que la INEGI bloquea las consultas tan continuas, por lo que el mismo código fue escrito para evitar esto, y en lugar de detener por completo el proceso, toma más tiempo.
+*Esta es la parte del código que tarda más tiempo. Esto se debe a que la INEGI bloquea las consultas tan continuas, por lo que el mismo código fue escrito para evitar esto, y en lugar de detener por completo el proceso, toma más tiempo.*
 
 ``` julia
 function Municipio_Estado(path::String)                                        
